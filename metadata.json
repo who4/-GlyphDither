@@ -1,0 +1,6 @@
+{
+  "name": "GlyphDither",
+  "description": "Hardware-accelerated ASCII typography dithering shader studio and Windows Electron After Effects plugin builder with custom character maps, frame blending, timeline keyframing, and 4K video export.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
